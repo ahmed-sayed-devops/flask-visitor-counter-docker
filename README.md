@@ -53,52 +53,68 @@ flask-visitor-counter-docker/
 ## Step-by-Step Screenshots
 
 ### 1. Python Code
-*screenshots/01-python-code.png* – Shows the Python Flask code that connects to Redis and counts visits.
+![Python Code](screenshots/01-python-code.png)  
+Shows the Python Flask code that connects to Redis and counts visits.
 
 ### 2. Requirements
-*screenshots/02-requirements.png* – Shows the Python dependencies (flask and redis) listed in requirements.txt.
+![Requirements](screenshots/02-requirements.png)  
+Shows the Python dependencies (flask and redis) listed in requirements.txt.
 
 ### 3. Dockerfile
-*screenshots/03-Dockerfile.png* – The Dockerfile used to containerize the Flask app.
+![Dockerfile](screenshots/03-Dockerfile.png)  
+The Dockerfile used to containerize the Flask app.
 
 ### 4. Docker Compose Configuration
-*screenshots/04-docker-compose.png* – Initial docker-compose.yml file defining Flask and Redis services.
+![Docker Compose](screenshots/04-docker-compose.png)  
+Initial docker-compose.yml file defining Flask and Redis services.
 
 ### 5. Project Directory
-*screenshots/05-project-dir.png* – Displays project files: Python script, Dockerfile, Docker Compose file, and requirements.txt.
+![Project Dir](screenshots/05-project-dir.png)  
+Displays project files: Python script, Dockerfile, Docker Compose file, and requirements.txt.
 
 ### 6. Building the Containers
-*screenshots/06-docker-compose-build.png* – Output of building containers with Docker Compose.
+![Docker Compose Build](screenshots/06-docker-compose-build.png)  
+Output of building containers with Docker Compose.
 
 ### 7. First Browser Visit
-*screenshots/07-browser-test1.png* – Shows the app on first visit (count starts at 1).
+![Browser Test 1](screenshots/07-browser-test1.png)  
+Shows the app on first visit (count starts at 1).
 
 ### 8. Second Browser Visit
-*screenshots/08-browser-test2.png* – Shows the counter incrementing on second visit.
+![Browser Test 2](screenshots/08-browser-test2.png)  
+Shows the counter incrementing on second visit.
 
 ### 9. Third Browser Visit
-*screenshots/09-browser-test3.png* – Another visit showing continuous incrementing.
+![Browser Test 3](screenshots/09-browser-test3.png)  
+Another visit showing continuous incrementing.
 
 ### 10. First Python Code Change
-*screenshots/10-change-python-code.png* – Updated the Python code to change the displayed message.
+![Change Python Code](screenshots/10-change-python-code.png)  
+Updated the Python code to change the displayed message.
 
 ### 11. No Change in Browser
-*screenshots/11-browser-no-change.png* – Shows that changes did not appear because the container was not linked to the code directory.
+![Browser No Change](screenshots/11-browser-no-change.png)  
+Shows that changes did not appear because the container was not linked to the code directory.
 
 ### 12. After Restarting Docker Compose
-*screenshots/14-browser-after-first-change.png* – After running docker-compose down and docker-compose up, the code change appears in the browser.
+![Browser After First Change](screenshots/14-browser-after-first-change.png)  
+After running docker-compose down and docker-compose up, the code change appears in the browser.
 
 ### 13. Adding Volume to Docker Compose
-*screenshots/17-docker-compose-change.png* – Shows the modified docker-compose.yml with a volume linking the container to the local code directory.
+![Docker Compose Change](screenshots/17-docker-compose-change.png)  
+Shows the modified docker-compose.yml with a volume linking the container to the local code directory.
 
 ### 14. Browser After Second Change
-*screenshots/18-browser1-after-second-change.png* – Code changes now reflect instantly, and counter continues from previous count.
+![Browser After Second Change](screenshots/18-browser1-after-second-change.png)  
+Code changes now reflect instantly, and counter continues from previous count.
 
 ### 15. Browser After Third Change
-*screenshots/21-browser1-after-third-change.png* – Third code change appears without resetting the counter.
+![Browser After Third Change](screenshots/21-browser1-after-third-change.png)  
+Third code change appears without resetting the counter.
 
 ### 16. Changing Default Port
-*screenshots/26-browser-after-change-port.png* – The app is now accessible on port 2000 instead of 5000.
+![Browser After Change Port](screenshots/26-browser-after-change-port.png)  
+The app is now accessible on port 2000 instead of 5000.
 
 ---
 

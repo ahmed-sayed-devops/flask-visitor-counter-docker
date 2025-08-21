@@ -1,0 +1,37 @@
+services:
+  web:
+    build: .
+    ports:
+      - "9000:5000"
+  redis:
+    image: redis:alpine
+
+
+   
+   
+   
+   
+   
+## there are two options to ensure the change gets updated in the app:
+# 1. rebuild the image by running the docker compose file again
+# 2. add bind mount volume in the Docker compose file
+
+   
+   ## Trying the second option:
+
+
+
+# Update the Dockerfileto add the bind mount volume:
+
+
+services:
+  web:
+    build: .
+    ports:
+      - "9000:5000"
+    volumes:
+      - .:/app
+    environment:
+      FLASK_DEBUG: "true"
+  redis:
+    image: "redis:alpine"
